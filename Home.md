@@ -1,4 +1,4 @@
-# Welcome to the metta wiki!
+# The Metta wiki!
 
 ## What is Metta
 Metta is an information security preparedness tool.
@@ -19,14 +19,14 @@ In other words, running adversarial simulations to test your network and EDR dev
 Please create a issue via Github.
 
 ## Install
-check the setup.md page
+See the setup.md page
 
 ## Actions
-See the Actions Page
+See the Actions wiki Page
 
 
 ## Scenarios
-See the Scenarios Page
+See the Scenarios wiki Page
 
 
 
