@@ -10,10 +10,11 @@ The project parses yaml files with actions and uses celery to queue these action
 ## Why Metta
 Metta (Pali) Loving kindness, gentle friendship; a practice for generating loving kindness said to be first taught by the Buddha as an antidote to fear. It helps cultivate our natural capacity for an open and loving heart and is traditionally offered along with other Brahma-vihara meditations that enrich compassion, joy in the happiness of others and equanimity. <b>These practices lead to the development of concentration, fearlessness, happiness and a greater ability to love.</b>
 
-In other words, running adversarial simulations to test your network and EDR devices should elevate your happiness levels and decrease those fear levels.
+In other words, running adversarial simulations to test your network and EDR devices should elevate your happiness levels and decrease those fear levels. It also makes the Blue Team feel loved.
 
 ## FAQ
-* Doesn't atomic testing do this? Yes, but it is a manual tool. We've ported a bunch of the functionality into Metta.
+1. Doesn't atomic testing do this? 
+Yes, but it is a manual tool. We've ported a bunch of the functionality into Metta.
 
 ## Ideas/Issues/Suggestions
 Please create a issue via Github.
