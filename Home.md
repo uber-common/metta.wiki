@@ -19,7 +19,7 @@ In other words, running adversarial simulations to test your network and EDR dev
 Please create a issue via Github.
 
 ## Install
-See the setup.md page
+See the [setup.md](https://github.com/uber-common/metta/blob/master/setup.md) page
 
 ## Actions
 See the Actions wiki Page
