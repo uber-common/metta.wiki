@@ -21,6 +21,9 @@ Please create a issue via Github.
 ## Install
 See the [setup.md](https://github.com/uber-common/metta/blob/master/setup.md) page
 
+## Running Metta
+See the [Running Metta](https://github.com/uber-common/metta/wiki/Running-Metta) wiki page
+
 ## Actions
 See the Actions wiki Page
 
