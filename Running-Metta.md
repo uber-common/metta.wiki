@@ -105,6 +105,16 @@ user@ubuntu:~/metta$ redis-server
 ```
 ### 1. edit config.ini to point to the virtualbox/vagrant boxes location and vagrant names
 
+You may want to run the following command to ignore changes to your config.ini file when you git pull in the future:
+```
+git update-index --assume-unchanged config.ini
+```
+
+To undo and start tracking again (if you forgot what files were untracked, see this question):
+```
+git update-index --no-assume-unchanged [<file> ...]
+```
+
 ### 2. "vagrant up" your vagrants if you haven't
 
 ### 3. In a new tab run  run_simulation_yaml.py
