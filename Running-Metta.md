@@ -103,7 +103,7 @@ user@ubuntu:~/metta$ redis-server
 
 
 ```
-### 1. edit workers/vagranttasks.py to point to the virtualbox/vagrant boxes location
+### 1. edit config.ini to point to the virtualbox/vagrant boxes location and vagrant names
 
 ### 2. "vagrant up" your vagrants if you haven't
 
@@ -111,7 +111,7 @@ user@ubuntu:~/metta$ redis-server
 
 ```
 
-$ python run_simulation_yaml.py MITRE/Adversarial_Simulation/actions_example.yml
+$ python run_simulation_yaml.py -f MITRE/Adversarial_Simulation/actions_example.yml
 
  __   __  _______  _______  _______  _______
 |  |_|  ||       ||       ||       ||   _   |
