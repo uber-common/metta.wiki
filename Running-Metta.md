@@ -110,9 +110,9 @@ You may want to run the following command to ignore changes to your config.ini f
 git update-index --assume-unchanged config.ini
 ```
 
-To undo and start tracking again (if you forgot what files were untracked, see this question):
+To undo and start tracking again:
 ```
-git update-index --no-assume-unchanged [<file> ...]
+git update-index --no-assume-unchanged config.ini
 ```
 
 ### 2. "vagrant up" your vagrants if you haven't
