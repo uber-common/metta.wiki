@@ -14,7 +14,10 @@ In other words, running adversarial simulations to test your network and EDR dev
 
 ## FAQ
 1. Doesn't atomic testing do this? 
-Yes, but it is a manual tool. We've ported a bunch of the functionality into Metta.
+Yes, but it is a manual tool. We've ported a bunch of the functionality into Metta. 
+
+2. Doesn't $X do this?
+Maybe, create an GitHub issue and we'll see if it makes sense to partner or port the functionality
 
 ## Ideas/Issues/Suggestions
 Please create a issue via Github.
