@@ -1,6 +1,6 @@
 # Vagrants
 
-Metta makes use of vagrants to have hosts to interact with.  The below is a quick-start to get something going. Ideally you'd make a instrumented virtualbox image with your organization's various tooling and then convert to a vagrant "[box](https://www.vagrantup.com/docs/virtualbox/boxes.html)"
+Metta makes use of vagrants to have hosts to interact with.  The below is a quick-start to get something going. Ideally you'd make a instrumented virtualbox image with your organization's various tooling and then convert to a vagrant "[box](https://www.vagrantup.com/docs/virtualbox/boxes.html)".
 
 ## Windows vagrant with Sysmon
 1. Download a windows virtualbox/vagrant image: [https://app.vagrantup.com/StefanScherer/boxes/windows_10](https://app.vagrantup.com/StefanScherer/boxes/windows_10)
@@ -40,3 +40,7 @@ The command completed successfully.
 ```
 sysmon.exe -accepteula -i sysmonconfig-export.xml
 ```
+![Sysmon Install](https://github.com/uber-common/metta/blob/master/docs/images/sysmon-install-windows10.png)
+
+7. You can then check logs of your activity
+![checking sysmon logs commandline](https://github.com/uber-common/metta/blob/master/docs/images/vagrant-sysmon.png)
