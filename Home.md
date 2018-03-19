@@ -17,7 +17,10 @@ In other words, running adversarial simulations to test your network and EDR dev
 Yes, but it is a manual tool. We've ported a bunch of the functionality into Metta. 
 
 2. Doesn't $X do this?
-Maybe, create an GitHub issue and we'll see if it makes sense to partner or port the functionality,
+Maybe, create an GitHub issue and we'll see if it makes sense to partner or port the functionality.
+
+3. I changed some code but things aren't working like they should. Any ideas?
+Try stopping your start_vagrant_celery.sh session and restarting it should pick up changes you made. In general it keeps the state of your code until you restart it. Didn't work? create a GitHub issue and/or ping carnal0wnage on Twitter.
 
 ## Ideas/Issues/Suggestions
 Please create a issue via Github.
@@ -29,11 +32,11 @@ See the [setup.md](https://github.com/uber-common/metta/blob/master/setup.md) pa
 See the [Running Metta](https://github.com/uber-common/metta/wiki/Running-Metta) wiki page
 
 ## Actions
-See the Actions wiki Page
+See the [Actions](https://github.com/uber-common/metta/wiki/Actions) wiki Page
 
 
 ## Scenarios
-See the Scenarios wiki Page
+See the [Scenarios](https://github.com/uber-common/metta/wiki/Scenarios) wiki Page
 
 
 
